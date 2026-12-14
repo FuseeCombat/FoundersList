@@ -45,6 +45,14 @@ button#btn:disabled{opacity:.6;cursor:default}
 .tag{margin:22px 0 0;font-size:13px;letter-spacing:.06em;text-align:center;color:var(--muted)}
 .hp{position:absolute;left:-5000px}
 [data-lang="fr"] .en,[data-lang="en"] .fr{display:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:18px;z-index:10}
+.modal[hidden]{display:none}
+.modal-box{width:100%;max-width:420px;background:var(--card);border:1px solid var(--silver);border-radius:12px;padding:30px 26px;text-align:center}
+.modal-box h2{margin:0 0 10px;font-family:Cinzel,Georgia,serif;font-size:24px;color:#fff}
+.modal-box p{margin:0 0 22px;font-size:15px;line-height:1.55;color:#b4b6bc}
+.modal-box a,.modal-box button{display:block;width:100%;height:48px;line-height:48px;margin-top:10px;font-family:inherit;font-size:15px;font-weight:600;border-radius:8px;text-decoration:none;cursor:pointer;padding:0}
+.modal-box a{background:var(--silver);color:#0b0b0c;border:0}
+.modal-box button{background:transparent;color:var(--muted);border:1px solid var(--line);line-height:normal}
 </style>
 </head>
 <body data-lang="en">
@@ -120,6 +128,17 @@ button#btn:disabled{opacity:.6;cursor:default}
     <span class="fr">Nos standards. Nos designs. Nos conditions.</span>
   </p>
 </main>
+<div class="modal" id="joined-modal" role="dialog" aria-modal="true" hidden>
+  <div class="modal-box">
+    <h2><span class="en">You're in.</span><span class="fr">Vous êtes inscrit.</span></h2>
+    <p>
+      <span class="en">Welcome to the Founders list. Check your inbox for future updates.</span>
+      <span class="fr">Bienvenue sur la liste Founders. Consultez votre boîte de réception pour les prochaines nouvelles.</span>
+    </p>
+    <a id="modal-product" href="welcome.html"><span class="en">See the product</span><span class="fr">Voir le produit</span></a>
+    <button type="button" id="modal-close"><span class="en">Close</span><span class="fr">Fermer</span></button>
+  </div>
+</div>
 <script>
 var AFTER_SIGNUP_URL = "welcome.html";
 var form = document.getElementById("signup");
@@ -153,6 +172,12 @@ try {
   if (saved === "fr" || saved === "en") setLang(saved);
 } catch (e) {}
 
+document.getElementById("modal-close").onclick = function() {
+  document.getElementById("joined-modal").hidden = true;
+};
+document.getElementById("modal-product").addEventListener("click", function() {
+  this.href = "welcome.html" + (document.body.getAttribute("data-lang") === "fr" ? "?lang=fr" : "");
+});
 form.addEventListener("submit", function(e) {
   e.preventDefault();
   var email = document.getElementById("EMAIL");
@@ -176,8 +201,10 @@ form.addEventListener("submit", function(e) {
   window.fcCallback = function(data) {
     done = true;
     if (data && data.result === "success") {
-      var q = document.body.getAttribute("data-lang") === "fr" ? "?lang=fr" : "";
-      window.location.href = AFTER_SIGNUP_URL + q;
+      btn.disabled = false;
+      btn.innerHTML = btnLabel;
+      form.reset();
+      document.getElementById("joined-modal").hidden = false;
     } else {
       btn.disabled = false;
       btn.innerHTML = btnLabel;
