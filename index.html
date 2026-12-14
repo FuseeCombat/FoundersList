@@ -18,6 +18,9 @@ main{width:100%;max-width:560px;display:flex;flex-direction:column;align-items:c
 .brand{margin-top:14px;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:20px;letter-spacing:.22em;color:#c9ccd1}
 h1{margin:28px 0 0;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:clamp(24px,6vw,32px);line-height:1.2;text-align:center;color:#fff}
 .lead{margin:16px 0 0;max-width:420px;font-size:15px;line-height:1.55;text-align:center;color:#b4b6bc}
+.product-link{margin:14px 0 0;font-size:14px;font-weight:600;text-align:center}
+.product-link a{color:var(--silver);text-decoration:underline;text-underline-offset:3px}
+.product-link a:hover{color:#fff}
 form{margin-top:28px;width:100%;background:var(--card);border:1px solid #2a2a2e;border-radius:12px;padding:26px 26px 22px;display:flex;flex-direction:column;gap:18px}
 .field{display:flex;flex-direction:column;gap:6px}
 label.t,legend{font-size:13px;font-weight:600;color:#d4d6db}
@@ -57,6 +60,12 @@ button#btn:disabled{opacity:.6;cursor:default}
   <p class="lead">
     <span class="en">Fight shorts built around function, with intention. Join the Founders list for first access. Your number is assigned at random.</span>
     <span class="fr">Un short de combat fait pour performer, pensé dans les moindres détails. 25 ensembles numérotés, un seul lancement, jamais réédité. Votre numéro est attribué au hasard. Inscrivez-vous à la liste Founders pour un accès prioritaire.</span>
+  </p>
+  <p class="product-link">
+    <a id="see-product" href="welcome.html">
+      <span class="en">See the product</span>
+      <span class="fr">Voir le produit</span>
+    </a>
   </p>
   <form id="signup" action="https://gmail.us18.list-manage.com/subscribe/post?u=5d3071c69880ddd7e3f76ffc9&amp;id=b745ab3c23&amp;f_id=00c4aee6f0" method="post" novalidate>
     <div class="field">
@@ -126,6 +135,14 @@ function setLang(lang) {
 }
 document.getElementById('lang-en').onclick = function() { setLang('en'); };
 document.getElementById('lang-fr').onclick = function() { setLang('fr'); };
+function updateProductLink() {
+  var a = document.getElementById('see-product');
+  if (!a) return;
+  a.href = 'welcome.html' + (document.body.getAttribute('data-lang') === 'fr' ? '?lang=fr' : '');
+}
+var _setLang = setLang;
+setLang = function(lang) { _setLang(lang); updateProductLink(); };
+updateProductLink();
 try {
   var saved = localStorage.getItem('fc-lang');
   if (saved === 'fr' || saved === 'en') setLang(saved);
