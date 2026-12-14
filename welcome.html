@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fusée Combat – Founders batch</title>
-<meta name="description" content="Fusée Combat fight shorts and rashguards. 25 numbered sets, one drop, never repeated. You're on the Founders list.">
+<meta name="description" content="Fusée Combat Founders Batch: 25 numbered sets of fight shorts and rashguard. Pre-sale price, timeline and terms.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+.fc-missing{color:#ffb4a8;font-weight:600}
+footer a{color:var(--silver)}
+
 
 :root{--bg:#0f1012;--card:#18191c;--line:#2a2c31;--text:#e9eaee;--mute:#9a9ea8;--silver:#cfd2da;--violet:#8d6bff;
 --serif:"Cormorant Garamond",Georgia,serif;--sans:"Barlow",system-ui,sans-serif}
@@ -84,6 +87,18 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
 .lang-switch button{background:transparent;border:1px solid var(--line);color:var(--mute);padding:6px 10px;border-radius:4px;cursor:pointer;font:600 .85rem var(--sans)}
 .lang-switch button[aria-pressed=true]{border-color:var(--violet);color:#fff;background:#2a1d57}
 
+
+.price{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:2rem 0 .6rem;max-width:44rem}
+.price div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.3rem}
+.price div.main{border-color:var(--violet);box-shadow:0 0 0 1px var(--violet) inset}
+.price small{display:block;color:var(--mute);font-size:.9rem}
+.price b{display:block;font:700 2.2rem/1.1 var(--serif);margin:.2rem 0}
+.note{color:var(--mute);font-size:.95rem;max-width:44rem;margin-top:.8rem}
+.btn[aria-disabled=true]{background:var(--card);border:1px solid var(--line);color:var(--silver);cursor:default}
+.steps{max-width:44rem;margin-top:1.6rem;padding-left:1.2rem;color:var(--mute)}
+.steps li{margin:.5rem 0}.steps b{color:var(--text);font-weight:500}
+.track small{display:block;font-size:.8rem;color:var(--mute);margin-top:.2rem;font-weight:400}
+.track li div{min-width:0}
 </style>
 </head>
 <body data-lang="en">
@@ -110,15 +125,24 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
 <section class="hero"><div class="w">
   <h1 class="en">Built for the mat.<br>Numbered to you.</h1>
   <h1 class="fr">Conçus pour l’entraînement.<br>Numérotés pour vous.</h1>
-  <p class="sub en">Fight shorts built around function, with intention. 25 numbered sets, one drop, never repeated. Your number is assigned at random.</p>
-  <p class="sub fr">Un short de combat fait pour performer, pensé dans les moindres détails. 25 ensembles numérotés, un seul lancement, jamais réédité. Votre numéro est attribué au hasard.</p>
-  <a class="btn" href="#status"><span class="en">See production status</span><span class="fr">Voir le suivi de production</span></a>
+  <p class="sub en">A matching fight shorts and rashguard set, built around function. 25 numbered sets, one drop, never repeated. Your number is assigned at random.</p>
+  <p class="sub fr">Un ensemble assorti short de combat et rashguard, pensé pour la fonction. 25 ensembles numérotés, un seul lancement, jamais réédité. Votre numéro est attribué au hasard.</p>
+
+  <div class="price" id="price">
+    <div class="main"><small class="en">Founders set (shorts + rashguard)</small><small class="fr">Ensemble Founders (short + rashguard)</small><b>CAD $139</b><small class="en">Save $15 vs buying separately. Same number on both pieces.</small><small class="fr">Économisez 15 $ vs achat séparé. Même numéro sur les deux pièces.</small></div>
+    <div><small>Shorts</small><b>CAD $89</b></div>
+    <div><small>Rashguard</small><b>CAD $65</b></div>
+  </div>
+  <p class="note en">Pre-sale target: mid-March 2027, open about three weeks. Prices in Canadian dollars. Delivery in Québec for this drop, shown before you pay. No duties or customs fees at your door.</p>
+  <p class="note fr">Prévente visée : mi-mars 2027, ouverte environ trois semaines. Prix en dollars canadiens. Livraison au Québec pour ce lancement, affichée avant le paiement. Aucuns droits ni frais de douane à la livraison.</p>
+  <p style="margin-top:1.6rem"><a class="btn" id="reserve" href="index.html" aria-disabled="false"><span class="en">Join the list for first access</span><span class="fr">Rejoindre la liste pour un accès prioritaire</span></a>
+  <a class="btn ghost" href="#status"><span class="en">See timeline</span><span class="fr">Voir le calendrier</span></a></p>
   <div class="facts">
     <span class="en">Sizes S to XXL</span><span class="fr">Tailles S à XXL</span>
     <span class="en">Flatlock stitching</span><span class="fr">Coutures flatlock</span>
     <span class="en">Hip mobility</span><span class="fr">Mobilité des hanches</span>
     <span class="en">No Velcro</span><span class="fr">Sans Velcro</span>
-    <span class="en">Abrasion-resistant fabrics</span><span class="fr">Tissus résistants à l’abrasion</span>
+    <span class="en">200 GSM fabric (confirmed on sample)</span><span class="fr">Tissu 200 g/m² (confirmé sur l’échantillon)</span>
   </div>
 </div></section>
 
@@ -135,14 +159,14 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
         <h3 class="fr">Shorts de combat</h3>
         <ul class="en">
           <li><b>Side slits and mesh panels</b> for kicks and scrambles</li>
-          <li><b>Reinforced fabric</b> on the seat and thighs for mat abrasion</li>
+          <li><b>Heavy 200 GSM fabric</b> on the main body for mat abrasion, tested before we sell</li>
           <li><b>Secure drawcord</b> that stays put</li>
           <li><b>Flatlock seams</b> to reduce chafe</li>
           <li><b>No Velcro</b> — nothing to snag your partners</li>
         </ul>
                         <ul class="fr">
           <li><b>Fentes et bandes latérales en mesh</b> pour les kicks et les scrambles</li>
-          <li><b>Tissu renforcé</b> au siège et aux cuisses pour résister à l’abrasion</li>
+          <li><b>Tissu lourd de 200 g/m²</b> sur le corps du short pour résister au tapis, testé avant la vente</li>
           <li><b>Cordon sécurisé</b> qui reste en place</li>
           <li><b>Coutures flatlock</b> pour limiter les irritations</li>
           <li><b>Sans Velcro</b> — rien qui accroche vos partenaires</li>
@@ -159,14 +183,14 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
           <li><b>Four-way stretch</b> fabric that moves with you</li>
           <li><b>Breathing mesh side panels</b> for airflow when the pace picks up</li>
           <li><b>Compression fit</b> that stays locked in during rolls</li>
-          <li><b>Reinforced high-stress zones</b> so nothing blows</li>
+          <li><b>Flatlock seams</b> through the high-stress zones</li>
           <li><b>Extended torso length</b> that stays tucked, no riding up</li>
         </ul>
                 <ul class="fr">
           <li><b>Tissu stretch quatre directions</b> qui suit vos mouvements</li>
           <li><b>Bandes latérales en mesh</b> pour respirer quand l’intensité monte</li>
           <li><b>Coupe compression</b> qui reste en place pendant les rolls</li>
-          <li><b>Zones de contrainte renforcées</b> pour plus de solidité</li>
+          <li><b>Coutures flatlock</b> dans les zones de forte contrainte</li>
           <li><b>Longueur de torse prolongée</b> pour rester bien rentré</li>
         </ul>
         <small class="en">Your number is printed inside the collar.</small>
@@ -176,32 +200,85 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
   </div>
 </div></section>
 
+<section style="padding-top:0"><div class="w">
+  <h2 class="en">Specifications</h2><h2 class="fr">Spécifications</h2>
+  <p class="sub en">What we have confirmed with the factory so far. Final specifications are published with real sample photos.</p>
+  <p class="sub fr">Ce qui est confirmé avec l’usine jusqu’ici. Les spécifications finales sont publiées avec de vraies photos de l’échantillon.</p>
+  <ul class="steps en">
+    <li><b>Fabric:</b> 92% polyester, 8% spandex, 200 GSM, four-way stretch, with mesh panels.</li>
+    <li><b>Print:</b> full sublimation, so the artwork does not crack or peel.</li>
+    <li><b>Shorts:</b> 1.5 inch waistband with internal drawcord, diamond gusset, side slits, flatlock seams.</li>
+    <li><b>Rashguard:</b> short sleeve, compression fit, mesh side panels 7 to 8 cm wide, flatlock seams.</li>
+    <li><b>Numbering:</b> sublimated inside the shorts waistband and inside the rashguard collar.</li>
+    <li><b>Sizes:</b> S to XXL, with a published size chart.</li>
+  </ul>
+  <ul class="steps fr">
+    <li><b>Tissu :</b> 92 % polyester, 8 % spandex, 200 g/m², stretch quatre directions, avec panneaux en mesh.</li>
+    <li><b>Impression :</b> sublimation complète, donc sans craquelures ni décollement.</li>
+    <li><b>Short :</b> ceinture de 1,5 po avec cordon intérieur, entrejambe en losange, fentes latérales, coutures flatlock.</li>
+    <li><b>Rashguard :</b> manches courtes, coupe compression, panneaux latéraux en mesh de 7 à 8 cm, coutures flatlock.</li>
+    <li><b>Numérotation :</b> sublimée à l’intérieur de la ceinture du short et à l’intérieur du col du rashguard.</li>
+    <li><b>Tailles :</b> S à XXL, avec un tableau de tailles publié.</li>
+  </ul>
+</div></section>
+
 <section id="status" style="background:var(--card);border-block:1px solid var(--line)"><div class="w">
   <h2 class="en">Production status</h2>
   <h2 class="fr">Suivi de production</h2>
-  <p class="sub en">Follow your pair from approved sample to your hands. We update this page at every stage.</p>
-  <p class="sub fr">Suivez votre commande de l’échantillon jusqu’à sa réception. Cette page est mise à jour à chaque étape.</p>
+  <p class="sub en">Follow your set from sample to your hands. Dates are targets, not promises, and we update this page at every stage.</p>
+  <p class="sub fr">Suivez votre ensemble de l’échantillon jusqu’à sa réception. Les dates sont des cibles, non des promesses, et cette page est mise à jour à chaque étape.</p>
   <ol class="track">
-    <li class="now"><i>1</i><span class="en">Sample production</span><span class="fr">Production de l’échantillon</span></li>
-    <li><i>2</i><span class="en">Sample testing</span><span class="fr">Tests</span></li>
-    <li><i>3</i><span class="en">Pre-sale</span><span class="fr">Prévente</span></li>
-    <li><i>4</i><span class="en">In production</span><span class="fr">En production</span></li>
-    <li><i>5</i><span class="en">Shipping</span><span class="fr">Expédition</span></li>
-    <li><i>6</i><span class="en">Quality check</span><span class="fr">Contrôle qualité</span></li>
-    <li><i>7</i><span class="en">In your hands</span><span class="fr">Entre vos mains</span></li>
+    <li class="now"><i>1</i><div><span class="en">Sample in development</span><span class="fr">Échantillon en développement</span><small class="en">Patterns in progress. Sample target: early to mid February 2027</small><small class="fr">Patrons en cours. Échantillon visé : début à mi-février 2027</small></div></li>
+    <li><i>2</i><div><span class="en">Sample testing</span><span class="fr">Tests</span><small class="en">Wash, fit and training tests. Target: February to early March 2027</small><small class="fr">Lavage, ajustement et entraînement. Cible : février à début mars 2027</small></div></li>
+    <li><i>3</i><div><span class="en">Pre-sale</span><span class="fr">Prévente</span><small class="en">Target: mid-March to early April 2027 (about 3 weeks)</small><small class="fr">Cible : mi-mars à début avril 2027 (environ 3 semaines)</small></div></li>
+    <li><i>4</i><div><span class="en">In production</span><span class="fr">En production</span><small class="en">About 4 to 5 weeks after the pre-sale closes</small><small class="fr">Environ 4 à 5 semaines après la fin de la prévente</small></div></li>
+    <li><i>5</i><div><span class="en">Shipping</span><span class="fr">Expédition</span><small class="en">About 1 to 2 weeks from Thailand</small><small class="fr">Environ 1 à 2 semaines depuis la Thaïlande</small></div></li>
+    <li><i>6</i><div><span class="en">Quality check</span><span class="fr">Contrôle qualité</span><small class="en">We inspect every piece before it ships to you</small><small class="fr">Chaque pièce est inspectée avant de vous être expédiée</small></div></li>
+    <li><i>7</i><div><span class="en">In your hands</span><span class="fr">Entre vos mains</span><small class="en">Estimated 8 to 10 weeks after the pre-sale closes (about June 2027)</small><small class="fr">Estimé à 8 à 10 semaines après la fin de la prévente (environ juin 2027)</small></div></li>
   </ol>
   <div class="latest">
     <b class="en">Latest update</b><b class="fr">Dernière mise à jour</b><br>
-    <span class="en">Our sample is in production. Testing comes next, then the pre-sale opens to Founders first. You'll hear about each stage by email.</span>
-    <span class="fr">L’échantillon est en production. Viennent ensuite les tests, puis la prévente réservée d’abord aux Founders. Vous serez informé de chaque étape par courriel.</span>
+    <span class="en">13 December 2026. The factory is developing the sample patterns. The physical sample comes next. Before the pre-sale opens, we will publish real photos and our test results here. Founders on the list hear first, by email.</span>
+    <span class="fr">13 décembre 2026. L’usine développe les patrons de l’échantillon. L’échantillon physique suivra. Avant l’ouverture de la prévente, nous publierons ici de vraies photos et nos résultats de tests. Les inscrits Founders sont informés en premier, par courriel.</span>
   </div>
 </div></section>
 
 <section><div class="w">
   <h2 class="en">Twenty-five numbers. Assigned at random.</h2>
   <h2 class="fr">Vingt-cinq numéros. Attribution au hasard.</h2>
-  <p class="sub en">Each pair of shorts and each rashguard is numbered 01 to 25. Your number is randomized when the pre-sale opens—no choosing, no racing for a favorite. What you get is uniquely yours.</p>
-  <p class="sub fr">Chaque short et chaque rashguard porte un numéro de 01 à 25. Votre numéro est attribué au hasard à l’ouverture de la prévente — sans choix ni réservation anticipée. Chaque pièce reste unique.</p>
+  <p class="sub en">Each pair of shorts and each rashguard is numbered 01 to 25. Your number is assigned at random after your payment is confirmed. No choosing, no racing for a favorite. A set carries the same number on the shorts and the rashguard.</p>
+  <p class="sub fr">Chaque short et chaque rashguard porte un numéro de 01 à 25. Votre numéro est attribué au hasard une fois votre paiement confirmé. Pas de choix, pas de course au numéro favori. Un ensemble porte le même numéro sur le short et le rashguard.</p>
+</div></section>
+
+<section><div class="w">
+  <h2 class="en">How the pre-sale works</h2><h2 class="fr">Comment fonctionne la prévente</h2>
+  <ol class="steps en">
+    <li><b>You reserve and pay by card.</b> Choose your set or single piece and your size. Payment is processed securely by Stripe. You can cancel for a full refund until the pre-sale closes.</li>
+    <li><b>We only order the batch if enough sets are reserved.</b> If the minimum is not reached by the closing date, every payment is refunded in full.</li>
+    <li><b>Production starts after the pre-sale closes.</b> The factory run takes about 4 to 5 weeks, then shipping.</li>
+    <li><b>We inspect every piece.</b> We check it against the approved sample before it ships to you.</li>
+    <li><b>You get an estimated delivery window at checkout.</b> If we miss it, you can cancel and be refunded.</li>
+  </ol>
+  <ol class="steps fr">
+    <li><b>Vous réservez et payez par carte.</b> Choisissez votre ensemble ou votre pièce et votre taille. Le paiement est traité de façon sécurisée par Stripe. Vous pouvez annuler avec remboursement complet jusqu’à la clôture de la prévente.</li>
+    <li><b>Nous ne commandons le lot que si assez d’ensembles sont réservés.</b> Si le minimum n’est pas atteint à la date de clôture, tous les paiements sont remboursés en totalité.</li>
+    <li><b>La production commence après la clôture de la prévente.</b> La fabrication prend environ 4 à 5 semaines, puis l’expédition.</li>
+    <li><b>Nous inspectons chaque pièce.</b> Elle est vérifiée par rapport à l’échantillon approuvé avant de vous être expédiée.</li>
+    <li><b>Une fenêtre de livraison estimée vous est indiquée au paiement.</b> Si nous la dépassons, vous pouvez annuler et être remboursé.</li>
+  </ol>
+  <h3 class="en" style="margin-top:2.4rem">What we test before we sell</h3><h3 class="fr" style="margin-top:2.4rem">Ce que nous testons avant de vendre</h3>
+  <ol class="steps en">
+    <li>Every measurement against the size chart.</li>
+    <li>Five washes at 30°C: shrinkage, colour bleed, print and number legibility.</li>
+    <li>Weeks of real grappling and striking sessions: seams, slits, gusset, mesh, waistband.</li>
+  </ol>
+  <ol class="steps fr">
+    <li>Chaque mesure par rapport au tableau de tailles.</li>
+    <li>Cinq lavages à 30 °C : rétrécissement, déteinte, impression et lisibilité du numéro.</li>
+    <li>Plusieurs semaines d’entraînement réel en grappling et en striking : coutures, fentes, entrejambe, mesh, ceinture.</li>
+  </ol>
+  <p class="note en">The results, good or bad, will be published on this page before the pre-sale opens.</p>
+  <p class="note fr">Les résultats, bons ou mauvais, seront publiés sur cette page avant l’ouverture de la prévente.</p>
 </div></section>
 
 <section style="padding-top:0"><div class="w">
@@ -209,8 +286,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
   <h2 class="fr">Questions fréquentes</h2>
   <details>
     <summary><span class="en">When does the drop open?</span><span class="fr">Quand la vente ouvre-t-elle ?</span></summary>
-    <p class="en">We'll email the Founders list the date before anyone else. Numbers are assigned at random when the pre-sale opens.</p>
-    <p class="fr">La date est envoyée par courriel à la liste Founders avant tout le monde. Les numéros sont attribués au hasard à l’ouverture de la prévente.</p>
+    <p class="en">The target is mid-March 2027, after the sample is tested. The exact date goes to the Founders list by email before anyone else. The pre-sale stays open for about three weeks, so you have time to decide.</p>
+    <p class="fr">La cible est la mi-mars 2027, après les tests de l’échantillon. La date exacte est envoyée par courriel à la liste Founders avant tout le monde. La prévente reste ouverte environ trois semaines, pour vous laisser le temps de décider.</p>
   </details>
   <details>
     <summary><span class="en">What is the Founders batch?</span><span class="fr">Qu’est-ce que le lot Founders ?</span></summary>
@@ -219,39 +296,60 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
   </details>
   <details>
     <summary><span class="en">Which sizes are available?</span><span class="fr">Quelles tailles sont offertes ?</span></summary>
-    <p>S, M, L, XL and XXL.</p>
+    <p class="en">S, M, L, XL and XXL. The size chart with measurements in inches and centimetres is published with the sample photos before the pre-sale opens.</p>
+    <p class="fr">S, M, L, XL et XXL. Le tableau de tailles, en pouces et en centimètres, est publié avec les photos de l’échantillon avant l’ouverture de la prévente.</p>
   </details>
   <details>
     <summary><span class="en">What does the durability guarantee cover?</span><span class="fr">Que couvre la garantie de durabilité ?</span></summary>
-    <p class="en"><b>Commercial durability guarantee.</b> For <b>3 months from the date you receive the item</b>, we cover manufacturing and construction failures under normal training: seam or stitching failure, fabric tears in normal use, and number/print issues with correct care.<br><br>
+    <p class="en"><b>90-day durability guarantee.</b> If your item breaks under normal training use within <b>90 days of the day you receive it</b> (seam failure, fabric tear, or print or number damage despite correct care), we either <b>refund you</b> or <b>pay for a professional repair</b>. We agree on which with you. Because each piece is numbered and never remade, we do not offer replacements under this guarantee.<br><br>
     <b>Not covered:</b> normal wear and fading, improper care, misuse, or modified items.<br><br>
-    <b>What we offer under this commercial guarantee:</b> a <b>refund</b>, or we <b>pay for a professional repair</b> (reasonable quote). We do not offer a replacement under this commercial guarantee.<br><br>
-    <b>How to claim:</b> use our <a href="https://us18.list-manage.com/contact-form?u=5d3071c69880ddd7e3f76ffc9&form_id=d05877b6e857d9f58c02b61bd56b05a7" target="_blank" rel="noopener">contact form</a> with order proof and clear photos.<br><br>
-    <b>Care:</b> wash cold (max 30°C), inside out, mild detergent, no bleach or softener; hang dry only.<br><br>
-    This commercial guarantee is <b>in addition to</b> the legal warranty under Quebec’s Consumer Protection Act, which you keep and which we cannot limit.</p>
-    <p class="fr"><b>Garantie commerciale de durabilité.</b> Pendant <b>3 mois à compter de la réception de l’article</b>, nous couvrons les défauts de fabrication et de construction en usage normal d’entraînement : rupture de couture, déchirure du tissu en utilisation normale, et défectuosité du numéro ou de l’impression malgré un entretien conforme.<br><br>
+    <b>Care:</b> wash cold (30°C maximum), inside out, mild detergent, no bleach or softener, hang dry.<br><br>
+    <b>How to claim:</b> email us or use the contact form, with your order number and clear photos. Details on the <a href="shipping-returns.html">shipping and returns page</a>.<br><br>
+    This guarantee is <b>in addition to</b> the legal warranty under Québec’s Consumer Protection Act, which you keep and which we cannot limit.</p>
+    <p class="fr"><b>Garantie de durabilité de 90 jours.</b> Si votre article se brise lors d’un usage normal à l’entraînement dans les <b>90 jours suivant sa réception</b> (rupture de couture, déchirure du tissu, ou dommage à l’impression ou au numéro malgré un entretien conforme), nous <b>vous remboursons</b> ou nous <b>payons une réparation professionnelle</b>. Nous convenons avec vous de la solution. Comme chaque pièce est numérotée et jamais refabriquée, nous n’offrons pas de remplacement dans le cadre de cette garantie.<br><br>
     <b>Exclusions :</b> usure et décoloration normales, entretien inadéquat, mauvais usage ou article modifié.<br><br>
-    <b>Ce que nous offrons dans le cadre de cette garantie commerciale :</b> un <b>remboursement</b>, ou la <b>prise en charge d’une réparation professionnelle</b> (devis raisonnable). Aucun remplacement n’est offert dans le cadre de cette garantie commerciale.<br><br>
-    <b>Réclamation :</b> utilisez notre <a href="https://us18.list-manage.com/contact-form?u=5d3071c69880ddd7e3f76ffc9&form_id=d05877b6e857d9f58c02b61bd56b05a7" target="_blank" rel="noopener">formulaire de contact</a> en joignant la preuve de commande et des photos claires.<br><br>
-    <b>Entretien :</b> lavage à froid (max. 30 °C), à l’envers, lessive douce, sans javel ni assouplissant; séchage à l’air uniquement.<br><br>
-    Cette garantie commerciale s’ajoute à la <b>garantie légale</b> prévue par la Loi sur la protection du consommateur du Québec, que vous conservez et que nous ne pouvons pas limiter.</p>
+    <b>Entretien :</b> lavage à froid (30 °C maximum), à l’envers, détergent doux, sans javellisant ni assouplissant, séchage à l’air.<br><br>
+    <b>Réclamation :</b> écrivez-nous par courriel ou utilisez le formulaire de contact, avec votre numéro de commande et des photos claires. Détails sur la <a href="shipping-returns.html?lang=fr">page livraison et retours</a>.<br><br>
+    Cette garantie s’ajoute à la <b>garantie légale</b> prévue par la Loi sur la protection du consommateur du Québec, que vous conservez et que nous ne pouvons pas limiter.</p>
   </details>
+  <details>
+    <summary><span class="en">Where do you deliver, and what about taxes and customs?</span><span class="fr">Où livrez-vous, et qu’en est-il des taxes et des douanes ?</span></summary>
+    <p class="en">This drop is delivered in Québec only. If you live elsewhere in Canada, join the list and we will tell you when delivery opens. Shipping cost and any applicable taxes are shown before you pay, and local hand-off is free in some areas. Import duties are handled before the goods reach us, so there are no customs fees at your door.</p>
+    <p class="fr">Ce lancement est livré au Québec seulement. Si vous habitez ailleurs au Canada, inscrivez-vous à la liste et nous vous dirons quand la livraison ouvrira. Les frais de livraison et les taxes applicables sont affichés avant le paiement, et la remise en main propre est gratuite dans certains secteurs. Les droits d’importation sont réglés avant que la marchandise nous parvienne : aucuns frais de douane à votre porte.</p>
+  </details>
+  <details>
+    <summary><span class="en">What if the minimum is not reached?</span><span class="fr">Que se passe-t-il si le minimum n’est pas atteint ?</span></summary>
+    <p class="en">We do not place the factory order, and every payment is refunded in full to the original card.</p>
+    <p class="fr">Nous ne passons pas la commande à l’usine, et chaque paiement est remboursé en totalité sur la carte d’origine.</p>
+  </details>
+  <details>
+    <summary><span class="en">Can I exchange my size or return it?</span><span class="fr">Puis-je échanger ma taille ou retourner l’article ?</span></summary>
+    <p class="en">Yes, within 14 days of receiving it, if it is unworn and unwashed with the inside number intact. We swap it for another size if one is available, otherwise we refund the item price. Return shipping is at your cost unless we made the error or the item is defective. Full details on the <a href="shipping-returns.html">shipping and returns page</a>.</p>
+    <p class="fr">Oui, dans les 14 jours suivant la réception, si l’article est non porté et non lavé avec le numéro intérieur intact. Nous l’échangeons contre une autre taille si disponible, sinon nous remboursons le prix de l’article. Les frais de retour sont à votre charge, sauf erreur de notre part ou article défectueux. Détails complets sur la <a href="shipping-returns.html?lang=fr">page livraison et retours</a>.</p>
+  </details>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <h2 class="en">Who is behind this</h2><h2 class="fr">Qui est derrière ce projet</h2>
+  <p class="sub en">Fusée Combat is a small independent brand based in Québec, founded by Loïc Côté. This is a first run, so we publish everything: the specs, the test results and the timeline. If something is delayed or fails testing, you will read it here and in your inbox before anyone has to ask.</p>
+  <p class="sub fr">Fusée Combat est une petite marque indépendante basée au Québec, fondée par Loïc Côté. Il s’agit d’une première série : nous publions tout, les spécifications, les résultats de tests et le calendrier. Si quelque chose est retardé ou échoue aux tests, vous le lirez ici et dans votre boîte de réception avant d’avoir à poser la question.</p>
+  <p class="note en">Questions: <span data-fc="emailLink"></span></p><p class="note fr">Questions : <span data-fc="emailLink"></span></p>
 </div></section>
 
 <section class="cta"><div class="w">
   <h2 class="en">Train with someone who should be on this list?</h2>
   <h2 class="fr">Vous connaissez quelqu’un qui devrait figurer sur cette liste ?</h2>
-  <p class="en">With only 25 sets, numbers go fast. Send them the link, or copy it and post it wherever your gym talks.</p>
-  <p class="fr">Avec seulement 25 ensembles, les places partent rapidement. Envoyez-leur le lien, ou copiez-le pour le partager.</p>
+  <p class="en">Only 25 sets will ever exist. Send them the link, or copy it and post it wherever your gym talks.</p>
+  <p class="fr">Il n’existera jamais que 25 ensembles. Envoyez-leur le lien, ou copiez-le pour le partager.</p>
   <a class="btn" id="share" href="mailto:?subject=Fus%C3%A9e%20Combat%20Founders%20list&body="><span class="en">Send it to a training partner</span><span class="fr">Envoyer à un partenaire d’entraînement</span></a>
   <button class="btn ghost" id="copy" type="button"><span class="en">Copy signup link</span><span class="fr">Copier le lien d’inscription</span></button>
 </div></section>
 </main>
 
-<footer><div class="w">
-  <span class="en">Combat sports apparel made with intention, built around function, released in limited runs.</span>
-  <span class="fr">Vêtements de sports de combat conçus pour l’entraînement et la performance, en séries limitées.</span>
-  <span>&copy; Fusée Combat</span>
+<footer><div class="w" style="display:block">
+  <p class="en" style="margin-bottom:.8rem">Fusée Combat, operated by <span data-fc="owner"></span>. <span data-fc="address"></span>. <span data-fc="phone"></span>. <span data-fc="emailLink"></span></p>
+  <p class="fr" style="margin-bottom:.8rem">Fusée Combat, exploitée par <span data-fc="owner"></span>. <span data-fc="address"></span>. <span data-fc="phone"></span>. <span data-fc="emailLink"></span></p>
+  <p><a href="terms.html" data-keeplang="terms.html"><span class="en">Terms of sale</span><span class="fr">Conditions de vente</span></a> · <a href="shipping-returns.html" data-keeplang="shipping-returns.html"><span class="en">Shipping and returns</span><span class="fr">Livraison et retours</span></a> · <a href="privacy.html" data-keeplang="privacy.html"><span class="en">Privacy policy</span><span class="fr">Politique de confidentialité</span></a> · &copy; Fusée Combat</p>
 </div></footer>
 
 <script>
@@ -263,13 +361,15 @@ function setLang(lang) {
   document.getElementById('lang-en').setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
   document.getElementById('lang-fr').setAttribute('aria-pressed', lang === 'fr' ? 'true' : 'false');
   try { localStorage.setItem('fc-lang', lang); } catch (e) {}
+  document.querySelectorAll('a[data-keeplang]').forEach(function(a){ a.href = a.getAttribute('data-keeplang') + (lang === 'fr' ? '?lang=fr' : ''); });
 }
 document.getElementById('lang-en').onclick = function() { setLang('en'); };
 document.getElementById('lang-fr').onclick = function() { setLang('fr'); };
 try {
   var q = new URLSearchParams(location.search).get('lang');
   var saved = q || localStorage.getItem('fc-lang');
-  if (saved === 'fr' || saved === 'en') setLang(saved);
+  if (saved !== 'fr' && saved !== 'en') saved = ((navigator.language || 'en').toLowerCase().indexOf('fr') === 0) ? 'fr' : 'en';
+  setLang(saved);
 } catch (e) {}
 
 const share = document.getElementById('share');
@@ -284,6 +384,18 @@ document.getElementById('copy').onclick = function() {
   };
   (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(done, function() { prompt('Copy this link', u); });
 };
+
+// Pre-sale switch: set PRESALE_OPEN to true and paste your Stripe Payment Link before opening.
+var PRESALE_OPEN = false;
+var STRIPE_URL = '';
+(function(){
+  var r = document.getElementById('reserve');
+  if (r && PRESALE_OPEN && STRIPE_URL) {
+    r.href = STRIPE_URL;
+    r.innerHTML = '<span class="en">Reserve your set</span><span class="fr">Réserver votre ensemble</span>';
+  }
+})();
 </script>
+<script src="site-config.js"></script><script src="fc-fill.js"></script>
 </body>
 </html>
