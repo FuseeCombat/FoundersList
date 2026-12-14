@@ -176,7 +176,8 @@ form.addEventListener("submit", function(e) {
   window.fcCallback = function(data) {
     done = true;
     if (data && data.result === "success") {
-      var q = document.body.getAttribute("data-lang") === "fr" ? "?lang=fr" : "";
+      try { localStorage.setItem("fc-joined", "1"); } catch (e) {}
+      var q = document.body.getAttribute("data-lang") === "fr" ? "?lang=fr&joined=1" : "?joined=1";
       window.location.href = AFTER_SIGNUP_URL + q;
     } else {
       btn.disabled = false;
