@@ -20,6 +20,6 @@ Static signup + welcome pages for the Fusée Combat Founders batch.
 
 ## Notes
 
-- Numbers are assigned at random (not chosen by the visitor).
+- Numbers are chosen by the buyer after payment (first come, first served).
 - Form posts to Mailchimp; successful JSONP signup redirects to `welcome.html`.
 - Share / copy links on the welcome page use the current site URL.
