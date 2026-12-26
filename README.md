@@ -1,25 +1,9 @@
-# Fusée Combat — Founders list
+# Fusée Combat — Drop 01 website
 
-Static signup + welcome pages for the Fusée Combat Founders batch.
+- `index.html` — Main streetwear-style Drop 01 homepage.
+- `signup.html` — Founders List signup page with the existing MailerLite form.
+- `site-config.js`, `fc-fill.js` — Shared site details and page helpers.
+- `terms.html`, `shipping-returns.html`, `privacy.html` — Policy pages.
+- `logo.webp`, `shorts_mockup.webp`, `rash_mockup.webp` — Product and brand assets.
 
-## Files
-
-- `index.html` — Join the Founders list (Mailchimp form)
-- `welcome.html` — Post-signup page (production status, product info)
-
-## Deploy
-
-### Netlify
-1. Connect this repo to Netlify, or drag-and-drop the folder.
-2. Publish directory: repo root (where `index.html` lives).
-3. After signup, users are redirected to `welcome.html` on the same domain.
-
-### GitHub Pages
-1. Settings → Pages → Source: Deploy from a branch.
-2. Branch: `main` (or `master`), folder: `/ (root)`.
-
-## Notes
-
-- Numbers are chosen by the buyer after payment (first come, first served).
-- Form posts to Mailchimp; successful JSONP signup redirects to `welcome.html`.
-- Share / copy links on the welcome page use the current site URL.
+Publish the repository root with GitHub Pages. The homepage signup buttons link to `signup.html`. The signup form submits to the existing MailerLite form and displays its inline success confirmation.
